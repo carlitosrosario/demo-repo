@@ -2,7 +2,7 @@
 
 A simple demo project.
 
-## Instalation
+## Installation
 
 Run the following to get started:
 
@@ -13,4 +13,4 @@ python greet.py
 
 ## Usage
 
-This script prints a personalised greeting too the console.
+This script prints a personalised greeting to the console.
